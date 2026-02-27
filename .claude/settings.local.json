@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \":*)",
+      "Bash(.gitignore:*)",
+      "Bash(git rm -r --cached knowledge_base/)",
+      "Bash(git add .gitignore)",
+      "Bash(git commit -m \"Remove knowledge_base from git \\(files too large for GitHub\\)\")",
+      "Bash(git push -f origin main)",
+      "Bash(git add CFP-Study-main/ .claude/settings.local.json .gitignore)",
+      "Bash(git commit -m \"Add CFP-Study reference project and update configuration\")",
+      "Bash(git push origin main)",
+      "Bash(while read commit)",
+      "Bash(do echo \"=== Commit $commit ===\")",
+      "Bash(git ls-tree -r --long \"$commit\")",
+      "Read(//f/hh_cc/finance_master/**)",
+      "Bash(sort -k1 -n -r)",
+      "Bash(done)",
+      "Bash(git rev-list --objects --all)",
+      "Bash(git cat-file --batch-check='%\\(objecttype\\) %\\(objectname\\) %\\(objectsize\\) %\\(rest\\)')",
+      "Bash(sort -n -k2 -r)",
+      "Bash(find . -type f -not -path \"./.git/*\" -not -path \"./knowledge_base/*\" -exec du -h {} +)",
+      "Bash(git ls-tree -r HEAD)",
+      "Bash(git add ROADMAP.md TODO.md)",
+      "Bash(git commit -m \"Add comprehensive roadmap and todo list for hybrid learning system \\(AI knowledge + book content\\)\")",
+      "Bash(git init)",
+      "Bash(git remote add origin https://github.com/hiddenguy1/Finance-Study.git)",
+      "Bash(git add .)"
+    ]
+  }
+}

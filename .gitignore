@@ -1,0 +1,8 @@
+# Ignore knowledge base files (too large for GitHub)
+knowledge_base/
+
+# Ignore coding directory (optional)
+# coding/
+
+# Don't ignore these study projects
+# (empty section - all other files will be tracked by default)
